@@ -1,0 +1,18 @@
+name = "pawline"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+# Operator dashboard storage. Create once:
+#   npx wrangler kv namespace create APPS
+# then paste the returned id below.
+# [[kv_namespaces]]
+# binding = "APPS"
+# id = "REPLACE_WITH_NAMESPACE_ID"
+
+# SMS confirmations (set once the Twilio number exists):
+#   npx wrangler secret put TWILIO_ACCOUNT_SID
+#   npx wrangler secret put TWILIO_AUTH_TOKEN
+#   npx wrangler secret put TWILIO_FROM_NUMBER
